@@ -1,0 +1,18 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+
+# Local Database & Cache (避免将大文件推送到 GitHub)
+data/*.duckdb
+data/*.duckdb.wal
+data/*.parquet
+data/*.csv
+
+# macOS
+.DS_Store
+
+# Local virtual environments
+.venv/
+venv/
