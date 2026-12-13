@@ -15,6 +15,30 @@ The project brings market data ingestion, SQL warehouse transformations, quantit
 
 Built-in watchlists cover the Magnificent 7, core index ETFs, AI and semiconductors, and large technology/cloud companies.
 
+### Market overview
+
+Compare watchlist returns against SPY and explore daily price moves and relative volume.
+
+![Market overview with normalized returns and volume anomaly radar](docs/images/market-overview.png)
+
+### Technical analysis
+
+Inspect a single stock using candlesticks, moving averages, Bollinger Bands, volume, and RSI.
+
+![Technical analysis with candlestick, volume, and RSI panels](docs/images/technical-analysis.png)
+
+### Portfolio backtest
+
+Adjust portfolio weights and compare historical growth, drawdown, and asset correlations.
+
+![Portfolio backtest with allocation controls, equity curve, drawdown, and correlation matrix](docs/images/portfolio-backtest.png)
+
+### Fundamental screener
+
+Explore the growth-versus-valuation quadrant and review the filtered company fundamentals.
+
+![Fundamental screener with growth and valuation scatter plot and company table](docs/images/fundamental-screener.png)
+
 ## Quick start
 
 Requires **Python 3.10+** and an internet connection to retrieve Yahoo Finance data. No API key is configured or required by this application.
